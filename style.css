@@ -1,0 +1,89 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+
+}
+.headcard ul li{
+    float: left;
+    margin: 25px;
+    list-style: none;
+ }
+ .img1 img{
+    width: 30px;
+    padding: 15px;
+    margin-top: 25px;
+ }
+ .line{
+    border: 0.3px solid black;
+ }
+ .container2{
+    display: flex;
+    justify-content: center;
+    gap: 140px;
+    margin: 20px;
+
+
+ }
+ .container2 img{
+    width: 450px;
+ }
+
+ .img2{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+ }
+ .img2 img{
+    border-radius: 10px;
+    width: 100px;
+ }
+.info{
+    max-width: 450px;
+
+}
+.company{
+    color: hsl(219, 9%, 45%);
+}
+.price{
+    margin: 15px;
+}
+.discount{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 2px 8px;
+}
+.Current-price{
+    font-size: 28px;
+    font-weight: bold;
+}
+.original-price{
+    margin-top: 8px;
+}
+.buttons{
+   
+}
+.buttons button{
+   border: none;
+   background: none;
+   color: orange;
+   font-weight: bold;
+   cursor: pointer;
+   font-size: 20px;
+}
+.add{
+   background: orange;
+   border: none;
+   border-radius: 8px;
+   color: rgb(0, 0, 0);
+   font-weight: bold;
+   cursor: pointer;
+   padding: 15px;
+   gap: 25px;
+}
+
+.main1{
+    display: flex;
+    gap: 32px;
+    color: black;
+}
